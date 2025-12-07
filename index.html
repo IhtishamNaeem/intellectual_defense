@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Intellectual Defense Kit</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Orbitron:wght@500;700&family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #0b1021; /* Deep Space Blue */
+            --card-bg: #151e32; /* Lighter Navy */
+            --accent-gold: #fbbf24; /* Logic/Truth */
+            --accent-red: #f87171; /* The Attack */
+            --accent-green: #34d399; /* The Defense */
+            --text-main: #e2e8f0;
+            --text-muted: #94a3b8;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #333; /* Browser bg */
+            margin: 0;
+            padding: 20px;
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Mobile Friendly Container */
+        .container {
+            max-width: 550px;
+            margin: 0 auto;
+        }
+
+        .page {
+            background-color: var(--bg-deep);
+            padding: 40px 30px;
+            margin-bottom: 30px;
+            border-radius: 8px; /* Slightly rounded */
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            position: relative;
+            overflow: hidden;
+            page-break-after: always;
+            border: 1px solid #1e293b;
+        }
+
+        .page:last-child {
+            page-break-after: auto;
+        }
+
+        /* Background Particle Effect (Static) */
+        .page::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: radial-gradient(#ffffff 1px, transparent 1px), radial-gradient(#ffffff 1px, transparent 1px);
+            background-size: 50px 50px;
+            background-position: 0 0, 25px 25px;
+            opacity: 0.05;
+            pointer-events: none;
+        }
+
+        /* Cover Page */
+        .cover-page {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 600px;
+            background: linear-gradient(180deg, #0b1021 0%, #1a233a 100%);
+        }
+
+        .logo-icon {
+            font-size: 5em;
+            margin-bottom: 20px;
+            color: var(--accent-gold);
+            text-shadow: 0 0 20px rgba(251, 191, 36, 0.3);
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.2em;
+            margin: 0;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #fff;
+        }
+
+        .bangla-title {
+            font-size: 1.3em;
+            margin-top: 15px;
+            font-weight: 500;
+            color: var(--accent-gold);
+        }
+
+        .tagline {
+            background: rgba(251, 191, 36, 0.1);
+            padding: 8px 15px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-top: 30px;
+            font-size: 0.9em;
+            border: 1px solid var(--accent-gold);
+            color: var(--accent-gold);
+        }
+
+        /* Section Styling */
+        h2 {
+            font-family: 'Merriweather', serif;
+            color: #fff;
+            border-bottom: 1px solid var(--accent-gold);
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 1.5em;
+        }
+
+        /* Argument Cards */
+        .defense-card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            border: 1px solid #2d3b55;
+            position: relative;
+        }
+
+        .attack-box {
+            background: rgba(248, 113, 113, 0.1);
+            border-left: 4px solid var(--accent-red);
+            padding: 10px 15px;
+            margin-bottom: 20px;
+            color: #ffcccc;
+            font-style: italic;
+        }
+
+        .defense-box {
+            position: relative;
+        }
+
+        .shield-icon {
+            position: absolute;
+            top: -10px;
+            right: 0;
+            font-size: 1.5em;
+            opacity: 0.2;
+        }
+
+        .logic-title {
+            color: var(--accent-green);
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.85em;
+            display: block;
+            margin-bottom: 8px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .highlight {
+            color: var(--accent-gold);
+            font-weight: 600;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--text-muted);
+            font-size: 0.8em;
+            border-top: 1px solid #2d3b55;
+            padding-top: 20px;
+        }
+
+        .social-links a {
+            color: var(--accent-gold);
+            text-decoration: none;
+            margin: 0 5px;
+            font-weight: 600;
+        }
+
+        @media print {
+            body { background: #fff; padding: 0; }
+            .container { max-width: 100%; margin: 0; }
+            .page { 
+                box-shadow: none; 
+                border: 1px solid #ccc; 
+                margin-bottom: 0; 
+                padding: 40px; 
+                background-color: #0b1021 !important; /* Force Dark Bg */
+                color: #e2e8f0 !important;
+                -webkit-print-color-adjust: exact; 
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="page cover-page">
+        <div class="logo-icon">🧠</div>
+        <h1>THE INTELLECTUAL<br>DEFENSE KIT</h1>
+        <div class="bangla-title">নাস্তিক্যবাদের ৫টি কঠিন প্রশ্নের লজিক্যাল উত্তর</div>
+        
+        <div class="tagline">"বিজ্ঞান দিয়ে বিশ্বাসকে ডিফেন্ড করার শর্টকাট গাইড"</div>
+        
+        <div style="margin-top: 60px; font-size: 0.9em; opacity: 0.7;">
+            STRATEGIC GUIDE BY<br>
+            <strong style="font-size: 1.2em; color: #fff;">ইহতিশামুল হক নাঈম</strong><br>
+            AI Engineer & Islamic Scholar
+        </div>
+    </div>
+
+    <div class="page">
+        <h2>ভূমিকা</h2>
+        <p>বিশ্বাস কোনো অন্ধ ধারণা নয়, এটি সর্বোচ্চ লজিকের নাম। নাস্তিক্যবাদের প্রশ্নগুলো শুনলে শুরুতে কঠিন মনে হয়, কিন্তু একটু গভীরে গেলেই দেখা যায় তাদের যুক্তিগুলো আসলে কতটা ঠুনকো।</p>
+        <p>এই গাইডে আমরা <strong>Science + Logic + Quran</strong> এর সমন্বয়ে ৫টি "Mic-Drop" উত্তর সাজিয়েছি।</p>
+
+        <div style="margin-top: 40px;"></div>
+
+        <div class="defense-card">
+            <div style="margin-bottom: 10px; font-family: 'Orbitron'; color: var(--accent-gold);">ARGUMENT 01: VISIBILITY</div>
+            
+            <div class="attack-box">
+                <strong>The Attack:</strong> "ঈশ্বরকে দেখা যায় না, তাই তিনি নেই। আমি যা দেখি না, তা বিশ্বাস করি না।"
+            </div>
+
+            <div class="defense-box">
+                <span class="shield-icon">🛡️</span>
+                <span class="logic-title">🛡️ LOGICAL DEFENSE</span>
+                <p>"তুমি কি তোমার <span class="highlight">'মন' (Mind)</span> বা <span class="highlight">'বুদ্ধি'</span> দেখতে পাও? না। কিন্তু তুমি জানো সেটা আছে।</p>
+                <p>তুমি কি 'গ্র্যাভিটি' বা 'ওয়াই-ফাই সিগন্যাল' দেখতে পাও? না। কিন্তু তার প্রভাব (Effect) দেখে তুমি বিশ্বাস করো সেটা আছে।</p>
+                <p>ঠিক তেমনি, আমরা আল্লাহকে দেখি না, কিন্তু তাঁর সৃষ্টি বা ডিজাইন (Effect) দেখে বুঝতে পারি একজন ডিজাইনার (Creator) আছেন। পেইন্টিং দেখে যেমন পেইন্টারকে বিশ্বাস করা লজিক্যাল, তেমনি মহাবিশ্ব দেখে স্রষ্টাকে বিশ্বাস করাই লজিক্যাল।"</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="defense-card">
+            <div style="margin-bottom: 10px; font-family: 'Orbitron'; color: var(--accent-gold);">ARGUMENT 02: THE BIG BANG</div>
+            
+            <div class="attack-box">
+                <strong>The Attack:</strong> "বিগ ব্যাং (Big Bang) দিয়েই সব সৃষ্টি হয়েছে, এখানে স্রষ্টার দরকার কী?"
+            </div>
+
+            <div class="defense-box">
+                <span class="logic-title">🛡️ LOGICAL DEFENSE</span>
+                <p>"বিগ ব্যাং হলো একটি ঘটনা (Event)। আর বিজ্ঞানের বেসিক রুল হলো— <em>'Every action has a reaction'</em> বা <em>'Every effect has a cause'</em>।</p>
+                <p>বিগ ব্যাং যদি 'এফেক্ট' হয়, তবে তার 'কজ' (Cause) বা কারণটা কে? শূন্য থেকে নিজে নিজে বিস্ফোরণ হয়ে এত সুশৃঙ্খল মহাবিশ্ব তৈরি হওয়া—এটা অনেকটা প্রিন্টিং প্রেসে বিস্ফোরণ হয়ে নিজে নিজে একটি ডিকশনারি তৈরি হয়ে যাওয়ার মতো অবাস্তব।</p>
+                <p>সেই 'বিস্ফোরণ' বা বিগ ব্যাং-এর সুইচটা যিনি টিপেছেন, তিনিই আল্লাহ।"</p>
+            </div>
+        </div>
+
+        <div class="defense-card">
+            <div style="margin-bottom: 10px; font-family: 'Orbitron'; color: var(--accent-gold);">ARGUMENT 03: EVOLUTION</div>
+            
+            <div class="attack-box">
+                <strong>The Attack:</strong> "বিবর্তনবাদ (Evolution) তো প্রমাণ করেছে মানুষ বানর থেকে এসেছে, তাহলে আদম (আ.) এর গল্প কি মিথ্যা?"
+            </div>
+
+            <div class="defense-box">
+                <span class="logic-title">🛡️ LOGICAL DEFENSE</span>
+                <p>"প্রথমত, ডারউইন নিজেই একে 'থিওরি' বলেছেন, 'ল' বা ধ্রুব সত্য বলেননি। বিজ্ঞানে থিওরি পরিবর্তনশীল।</p>
+                <p>দ্বিতীয়ত, বিবর্তনবাদ যদি সত্যিও হয় (তর্কের খাতিরে), তবুও এটি শুধুমাত্র একটি <span class="highlight">'প্রক্রিয়া' (Mechanism)</span> ব্যাখ্যা করে, কিন্তু 'প্রাণ' (Life) কোথা থেকে এলো বা 'চেতনা' (Consciousness) কীভাবে তৈরি হলো—তার উত্তর দিতে পারে না।</p>
+                <p>একটি অটোমেটিক গাড়ি কীভাবে চলে তা মেকানিক ব্যাখ্যা করতে পারে, কিন্তু গাড়িটা কে বানালো—সেটা ব্যাখ্যা করতে ইঞ্জিনিয়ার লাগে। বিবর্তন (যদি থাকে) হলো প্রসেস, আর আল্লাহ হলেন সেই প্রসেসের ডিজাইনার।"</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="page">
+        <div class="defense-card">
+            <div style="margin-bottom: 10px; font-family: 'Orbitron'; color: var(--accent-gold);">ARGUMENT 04: PURPOSE</div>
+            
+            <div class="attack-box">
+                <strong>The Attack:</strong> "বিজ্ঞান তো সব ব্যাখ্যা করতে পারে, ধর্মের দরকার কী?"
+            </div>
+
+            <div class="defense-box">
+                <span class="logic-title">🛡️ LOGICAL DEFENSE</span>
+                <p>"বিজ্ঞান ব্যাখ্যা করতে পারে <span class="highlight">'কিভাবে' (How)</span> বিষ কাজ করে, কিন্তু বিজ্ঞান বলতে পারে না বিষ খেয়ে আত্মহত্যা করা <span class="highlight">'কেন' (Why)</span> অনৈতিক।</p>
+                <p>বিজ্ঞান আমাদের জীবনকে সহজ করে (Technology), আর ধর্ম আমাদের জীবনের অর্থ (Purpose) দেয়। আমি কোথা থেকে এসেছি এবং মৃত্যুর পর কোথায় যাব—এই প্রশ্নের উত্তর ল্যাবরেটরিতে নেই, আছে ওহীতে। জীবন চালাতে বিজ্ঞান লাগে, আর জীবন সাজাতে ধর্ম লাগে।"</p>
+            </div>
+        </div>
+
+        <div class="defense-card">
+            <div style="margin-bottom: 10px; font-family: 'Orbitron'; color: var(--accent-gold);">ARGUMENT 05: SUFFERING</div>
+            
+            <div class="attack-box">
+                <strong>The Attack:</strong> "পৃথিবীতে এত দুঃখ-কষ্ট কেন? ঈশ্বর থাকলে কি তিনি এগুলো হতে দিতেন?"
+            </div>
+
+            <div class="defense-box">
+                <span class="logic-title">🛡️ LOGICAL DEFENSE</span>
+                <p>"শিক্ষক ক্লাসে ছাত্রদের কঠিন প্রশ্ন করেন কেন? তাদের ফেইল করানোর জন্য? না, তাদের যোগ্যতা যাচাই করার জন্য।</p>
+                <p>দুনিয়াটা আমাদের জন্য 'জান্নাত' নয়, এটি একটি <span class="highlight">'পরীক্ষার হল'</span>। দুঃখ-কষ্ট হলো সেই পরীক্ষার প্রশ্নপত্র। আল্লাহ দেখতে চান আমরা ধৈর্যের পরিচয় দেই কিনা।</p>
+                <p>যদি সব কিছুই পারফেক্ট হতো, তবে তো এটা দুনিয়া হতো না, জান্নাত হতো।"</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="page" style="display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+        <h2 style="border: none;">FINAL THOUGHT</h2>
+        <div style="font-size: 1.2em; max-width: 400px; margin-bottom: 30px;">
+            "ইসলাম অন্ধ বিশ্বাসের ধর্ম নয়, এটি চিন্তাশীলদের ধর্ম। প্রশ্ন করতে ভয় পাবেন না, শুধু সঠিক উত্তরটা খোঁজার সাহস রাখুন।"
+        </div>
+
+        <div style="border: 1px solid var(--accent-gold); padding: 20px; border-radius: 8px;">
+            <strong>CONNECT WITH THE AUTHOR</strong><br><br>
+            <div class="social-links">
+                <a href="https://www.facebook.com/naeemazhar2" target="_blank">FACEBOOK PROFILE</a> |
+                <a href="https://www.youtube.com/@IHTISHAMUL" target="_blank">YOUTUBE CHANNEL</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; The Intellectual Defense Kit | Ihtishamul Haque Naeem
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
